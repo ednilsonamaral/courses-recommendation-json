@@ -1,0 +1,42 @@
+[
+  {
+    "id": 10,
+    "name": "Ciência da Computação",
+    "category": "Tecnologia"
+  },
+  {
+    "id": 20,
+    "name": "Banco de Dados",
+    "category": "Tecnologia"
+  },
+  {
+    "id": 30,
+    "name": "Engenharia de Software",
+    "category": "Tecnologia"
+  },
+  {
+    "id": 40,
+    "name": "Administração de Empresas",
+    "category": "Gestão"
+  },
+  {
+    "id": 50,
+    "name": "Ciências Contábeis",
+    "category": "Gestão"
+  },
+  {
+    "id": 60,
+    "name": "Gestão de Recursos Humanos",
+    "category": "Gestão"
+  },
+  {
+    "id": 70,
+    "name": "Artes Visuais",
+    "category": "Educação"
+  },
+  {
+    "id": 80,
+    "name": "Ciências Sociais",
+    "category": "Educação"
+  }
+]

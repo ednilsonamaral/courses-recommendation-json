@@ -1,0 +1,80 @@
+[
+  {
+    "id": 100,
+    "name": "Ednilson",
+    "age": 30,
+    "courses": [
+      {
+        "id": 10,
+        "name": "Ciência da Computação",
+        "category": "Tecnologia"
+      },
+      {
+        "id": 20,
+        "name": "Banco de Dados",
+        "category": "Tecnologia"
+      }
+    ]
+  },
+  {
+    "id": 200,
+    "name": "Rodrigo",
+    "age": 10,
+    "courses": [
+      {
+        "id": 10,
+        "name": "Ciência da Computação",
+        "category": "Tecnologia"
+      },
+      {
+        "id": 20,
+        "name": "Banco de Dados",
+        "category": "Tecnologia"
+      }
+    ]
+  },
+  {
+    "id": 300,
+    "name": "Maria",
+    "age": 25,
+    "courses": [
+      {
+        "id": 40,
+        "name": "Administração de Empresas",
+        "category": "Gestão"
+      },
+      {
+        "id": 70,
+        "name": "Artes Visuais",
+        "category": "Educação"
+      },
+      {
+        "id": 50,
+        "name": "Ciências Contábeis",
+        "category": "Gestão"
+      }
+    ]
+  },
+  {
+    "id": 400,
+    "name": "João",
+    "age": 28,
+    "courses": [
+      {
+        "id": 10,
+        "name": "Ciência da Computação",
+        "category": "Tecnologia"
+      },
+      {
+        "id": 70,
+        "name": "Artes Visuais",
+        "category": "Educação"
+      },
+      {
+        "id": 80,
+        "name": "Ciências Sociais",
+        "category": "Educação"
+      }
+    ]
+  }
+]
