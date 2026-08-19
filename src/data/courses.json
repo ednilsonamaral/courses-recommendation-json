@@ -1,42 +1,42 @@
 [
   {
     "id": 10,
-    "name": "Ciência da Computação",
-    "category": "Tecnologia"
+    "name": "Computer Science",
+    "category": "Technology"
   },
   {
     "id": 20,
-    "name": "Banco de Dados",
-    "category": "Tecnologia"
+    "name": "Database Systems",
+    "category": "Technology"
   },
   {
     "id": 30,
-    "name": "Engenharia de Software",
-    "category": "Tecnologia"
+    "name": "Software Engineering",
+    "category": "Technology"
   },
   {
     "id": 40,
-    "name": "Administração de Empresas",
-    "category": "Gestão"
+    "name": "Business Administration",
+    "category": "Management"
   },
   {
     "id": 50,
-    "name": "Ciências Contábeis",
-    "category": "Gestão"
+    "name": "Accounting",
+    "category": "Management"
   },
   {
     "id": 60,
-    "name": "Gestão de Recursos Humanos",
-    "category": "Gestão"
+    "name": "Human Resources Management",
+    "category": "Management"
   },
   {
     "id": 70,
-    "name": "Artes Visuais",
-    "category": "Educação"
+    "name": "Visual Arts",
+    "category": "Education"
   },
   {
     "id": 80,
-    "name": "Ciências Sociais",
-    "category": "Educação"
+    "name": "Social Sciences",
+    "category": "Education"
   }
 ]
